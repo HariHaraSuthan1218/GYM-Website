@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+        }
+
+        .image-overlay {
+            position: relative;
+            width: 500px;
+        }
+
+        .font-size {
+            position: absolute;
+            color: white;
+            font-size: 30px 15px;
+            top: 300px;
+            left: 220px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+
+        .display-items {
+            display: flex;
+            flex-wrap: wrap;
+            position: absolute;
+        }
+
+        .content {
+            padding-top: 1300px;
+            font-size: 20px;
+            display: flex;
+            justify-content: space-between;
+            padding-left: 70px;
+            padding-right: 100px;
+
+        }
+        .formclass{
+            display: flex;
+         
+               gap: 20px;
+
+        }
+        .formgroup{
+            display: flex;
+            flex-direction: column;
+         
+        }
+         .box-size{
+            width: 350px;
+            height: 30px;
+         }
+         button{
+            background-color: white;
+            border-radius: 50px;
+            padding: 10px;
+            width:200px;
+            
+        }
+        button:hover{
+            background-color: black;
+            color: white;
+            
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            padding: 15px 10px;
+            background-color: black;
+            color: white;
+        }
+        
+          .navlinks {
+            list-style-type: none;
+            color: white;
+            
+        }
+
+        .navlinks li {
+            display: inline-block;
+            padding: 0px 20px;
+            cursor: pointer;
+        }
+        .navlinks li a {
+            text-decoration: none;
+            color: black;
+            border: 2px solid red;
+            padding: 6px;
+            border-radius: 20px;
+            background-color: #fff;
+            border-style: dotted;
+        }
+
+    </style>
+</head>
+
+<body>
+
+     <header>
+        <h1>KLIPSAN</h1>
+        <nav>
+            <ul class="navlinks">
+                <li><a href="./classes.html">Classes</a></li>
+                <li><a href="./Instructors.html">Instructors</a></li>
+                <li><a href="./Locations.html">Locations</a></li>
+                <li><a href="./shop.html">Shop</a></li>
+            </ul>
+        </nav>
+        <a href="#" >
+            <button>
+                    Join Our Jym
+            </button>
+        </a>
+    </header>
+    <div class="display-items">
+        <div class="image-overlay">
+            <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845478-QY336CGB319C7V2J9P0R/Nicole%2BWinter.jpg?format=2500w"
+                alt="1" height="600px">
+            <div class="font-size">
+                <h2>NICOLE WINTER</h2>
+                <p> PILATES, YOGA</p>
+            </div>
+        </div>
+
+        <div class="image-overlay">
+            <div>
+                <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845484-ULMHSV4RD7QF5UH5DY2T/Stocksy_comp_2908015-%281%29.jpg?format=2500w"
+                    alt="2" height="600px">
+            </div>
+            <div class="font-size">
+                <h2>AARON HUGHES</h2>
+                <p>STRENGTH TRAINING, BOXING</p>
+            </div>
+        </div>
+
+        <div class="image-overlay">
+            <div>
+                <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845489-7ET4Y8RHYKQMMS1ER3CS/Derrick%2BSawyers.%2BCardio%252C%2BCore.jpg?format=2500w"
+                    alt="3" height="600px">
+            </div>
+            <div class="font-size">
+                <h2>DERRICK SAWYERS</h2>
+                <p>CARDIO, CORE</p>
+            </div>
+        </div>
+
+        <div class="image-overlay">
+            <div>
+                <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845500-CUULFHP3RRMHTV8179R0/Aliyah%25252BWilliams.%25252BCore%2525252C%25252BCardio.jpg?format=2500w"
+                    alt="4" height="600px">
+            </div>
+            <div class="font-size">
+                <h2>ALIYAH WILLIAMS</h2>
+                <p>CORE, CARDIO</p>
+            </div>
+        </div>
+
+        <div class="image-overlay">
+            <div>
+                <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845506-E2OZ4XVFK4UVUCD04DG5/Omar+Harris.+Cardio%2C+Yoga.?format=2500w"
+                    alt="5" height="600px">
+            </div>
+            <div class="font-size">
+                <h2>OMAR HARRIS</h2>
+                <p>CARDIO, YOGA</p>
+            </div>
+        </div>
+
+        <div class="image-overlay">
+            <div>
+                <img src="https://images.squarespace-cdn.com/content/v1/624b3c6e48a38b1e837e59fb/1649097845511-TQ5BY6SQ7XDQGHC8302G/Teshia+Harris.+Boxing%2C+Strength.?format=2500w"
+                    alt="6" height="600px">
+            </div>
+            <div class="font-size">
+                <h2>TESHIA MILLER</h2>
+                <p>BOXING, STRENGTH TRAINING</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="content">
+        <div>
+            <h1>INTERESTED IN <br> PERSONAL TRAINING?</h1>
+            <p>Share your personal training goals, any <br> questions you have, or anything you’d <br> like to learn
+                more about—we’ll be in <br>touch soon to chat next steps.</p>
+        </div>
+        <div>
+                <form action="">
+                    <div class="formclass">
+
+                    <div class="formgroup">
+            <label for="">First Name</label> 
+          
+            <input type="text" placeholder="Name" required> 
+            </div>
+
+            <div class="formgroup">
+
+            <label for="Last Name">Last name</label>
+        
+            <input type="text" placeholder="last name" required>
+            </div>
+            </div> <br>
+
+            <div>
+                <label for="">Email (required)</label>
+                <br>
+                <input type="email" placeholder="email" name="email" class="box-size">
+                <br><br>
+                <label for="">Training goals(required)</label>
+                <br> <br>
+                <label for="">Select all that apply</label>
+                <br><br>
+                <input type="checkbox" name="lang" value="Weight loss">Weight loss <br>
+                <input type="checkbox" name="lang" value="Build muscle">Build muscle <br> 
+                <input type="checkbox" name="lang" value="Improve endurance">Improve endurance <br>
+                <input type="checkbox" name="lang" value="General fitness">General fitness <br>
+                <input type="checkbox" name="lang" value="Injury/rehab">Injury/rehab <br>
+                <input type="checkbox" name="lang" value="Not sure yet">Not sure yet 
+                <p>How often do you want to train per week?(required)</p>
+                 <select name="value" id="cars">
+                <option value="1x/week (just getting started)">1x/week (just getting started)</option>
+                <option value="2-3x/week (building consistency)">2-3x/week (building consistency)</option>
+                <option value="4-5x/week (all in!)">4-5x/week (all in!)</option>
+                <option value="6+ sessions/week (next level!)">6+ sessions/week (next level!)</option>
+                <option value="Not sure yet">Not sure yet</option>
+                </select>
+                <br> <br>
+                <button>Submit</button>
+                 <br><br>
+            </div>
+
+             </form>
+        </div>
+    </div>
+
+    
+    <div style="background-color: black; padding-top: 0px;" >
+    
+    <div style="color: white; display: flex; justify-content: space-between; padding-left: 30px; padding-right: 30px;  ">
+        <div>
+            <h2>STAY UPDATED</h2>
+            <p>Sign up to be the first to find out when we add new classes, amenities, and <br> more. We respect your
+                privacy and will never share your information with <br>any third-party vendors.</p>
+        </div>
+        <div style="padding-top: 20px;">
+            <input type="email" placeholder="Email Address" style="width: 250px; height: 25px;"> <button>Sign Up</button>
+        </div>
+    </div>
+    <hr style=" margin: 30px;">
+
+
+    <div style="color: white; display: flex;justify-content: space-between; padding-left: 30px; padding-right: 30px; padding-bottom: 60px;">
+        <div>
+            <h2>SUPPORT</h2>
+            <p> <u>Terms and Conditions <br>Private Policy <br> FAQs </u> </p>
+        </div>
+        <div>
+            <h2>CONTACT</h2>
+            <p>email@example.com <br>1+(555)-555-5555</p>
+        </div>
+        <div>
+            <h2>KLIPSAN</h2>
+            <a href=""><img width="64" height="64" src="https://img.icons8.com/arcade/64/instagram-new.png"
+                    alt="instagram-new" /></a>
+            <a href=""><img width="48" height="48" src="https://img.icons8.com/color/48/youtube-play.png"
+                    alt="youtube-play" /></a>
+            <a href=""><img width="48" height="48" src="https://img.icons8.com/color/48/facebook-new.png"
+                    alt="facebook-new" /></a>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
